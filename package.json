@@ -2,7 +2,7 @@
   "name": "care-desk",
   "version": "0.1.0",
   "private": true,
-  "description": "Care Desk: a safety-first patient-support copilot. Unofficial concept for Dispensed by Chanon Poovaviranon (Beam). All data is fictional.",
+  "description": "Care Desk: a safety-first patient-support copilot. A concept by Chanon Poovaviranon (Beam). All data is fictional.",
   "scripts": {
     "predev": "tsx scripts/build-public-data.ts",
     "dev": "next dev",

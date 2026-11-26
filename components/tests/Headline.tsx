@@ -8,7 +8,7 @@ import { useIsSample } from "@/lib/client/data";
 import { everyOrCount, headline, percent } from "./model";
 
 /**
- * The run's calendar date in Sydney, where Dispensed is based, as "2026-09-25". The ISO time is UTC, so a run early in
+ * The run's calendar date in Sydney (the demo's home time zone), as "2026-09-25". The ISO time is UTC, so a run early in
  * the Sydney or Bangkok morning would otherwise read as the day before, and before the changelog's own date for it.
  */
 function sydneyDate(iso: string): string {

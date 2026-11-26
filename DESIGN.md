@@ -640,7 +640,7 @@ Photos carry the human story; the product carries the proof. The people are phot
 - **Licence and credits.** All photos except the headshot are from Unsplash, free under the Unsplash License
   (attribution optional). Each source is listed in `public/images/credits.txt`; add any new photo there.
 - **Eucalyptus is the texture.** It is the brand world's botanical note (Australian, calm) and its sage greens sit
-  with the mint tints. It is not cannabis: never use cannabis imagery, and no Dispensed logo or artwork.
+  with the mint tints. It is not cannabis: never use cannabis imagery, and no third-party logo or artwork.
 
 ## Components
 
@@ -751,8 +751,7 @@ wrong.
 ### Concept footer
 Required on every screen, in muted label type above a warm rule. It is one centred line on a wide screen (two short
 centred lines on a phone): the fixed notice (`CONCEPT_NOTICE` in `components/shell/ConceptFooter.tsx`, never
-reworded: "Concept for Dispensed. Not affiliated with Dispensed. All patients, orders and messages are
-fictional."), then the byline "Built by Chanon Poovaviranon (Beam)", Email and LinkedIn. The name is in the byline
+reworded: "Concept demo, not a real service. All patients, orders and messages are fictional."), then the byline "Built by Chanon Poovaviranon (Beam)", Email and LinkedIn. The name is in the byline
 only, once; the notice does not contain it. `hideByline` drops only the name (the notice and both links stay): the
 welcome passes it, because its Talk to me section names the builder on the same screen. On the full-height desk and
 clinician screens the footer becomes one slim bar inside the frame.

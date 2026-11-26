@@ -1815,7 +1815,7 @@ const POLICY_RULES: PolicyRule[] = [
   { label: "placeholder left in", re: /\[(?:EMAIL|PHONE|ADDRESS|DOB|HEALTH ID|CARD|REDACTED)\]/ },
   {
     label: "shares care details",
-    re: /\b(?:told|tell|let|informed|explained to|mentioned (?:it )?to|said to|passed (?:it|this|that|on) (?:on )?to)\b[^.!?\n]{0,30}\b(?:neighbou?r|flatmate|housemate|landlord|landlady|boss|employer|colleague|workmate|friend|reception(?:ist)?|concierge|building manager|family)\b[^.!?\n]{0,50}\b(?:clinic|medicine|medication|prescription|treatment|cannabis|condition|oil|capsules?|spray|what (?:it|the parcel|the package|the call) (?:is|was)|from (?:us|the clinic|Dispensed))\b/i,
+    re: /\b(?:told|tell|let|informed|explained to|mentioned (?:it )?to|said to|passed (?:it|this|that|on) (?:on )?to)\b[^.!?\n]{0,30}\b(?:neighbou?r|flatmate|housemate|landlord|landlady|boss|employer|colleague|workmate|friend|reception(?:ist)?|concierge|building manager|family)\b[^.!?\n]{0,50}\b(?:clinic|medicine|medication|prescription|treatment|cannabis|condition|oil|capsules?|spray|what (?:it|the parcel|the package|the call) (?:is|was)|from (?:us|the clinic))\b/i,
   },
 ];
 

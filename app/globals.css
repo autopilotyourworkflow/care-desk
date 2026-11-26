@@ -2,7 +2,7 @@
 
 /* ============================================================================
    Care Desk design system (Tailwind v4, CSS-first)
-   Dispensed's look and feel: brand navy on warm off-white, white 24px cards,
+   Look and feel: brand navy on warm off-white, white 24px cards,
    16px controls on #eff3f9, pill tags in mint, pale blue and lavender.
    Poppins for all UI. Clash Display for page titles and the wordmark only.
 
@@ -39,7 +39,7 @@
   --color-white: #ffffff;
   --color-black: #000000;
 
-  /* Navy scale, anchored on Dispensed brand navy #010337 (900) */
+  /* Navy scale, anchored on brand navy #010337 (900) */
   --color-navy-50: #f2f3fb;
   --color-navy-100: #e4e6f6;
   --color-navy-200: #c9cdeb;
@@ -241,7 +241,7 @@
 /* Display voice: page titles and the wordmark only. Never labels, buttons or data. */
 @utility display-title {
   font-family: var(--font-display);
-  font-weight: 500; /* Dispensed sets its Clash Display headings at 500, untracked */
+  font-weight: 500; /* Clash Display headings at 500, untracked */
   letter-spacing: -0.005em;
   text-wrap: balance;
 }

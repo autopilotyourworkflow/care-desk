@@ -3,7 +3,7 @@ import { BUILDER } from "@/components/welcome/BuilderContact";
 
 /** The fixed concept notice. The builder's name is not in it: the footer's byline says it once. */
 export const CONCEPT_NOTICE =
-  "Concept for Dispensed. Not affiliated with Dispensed. All patients, orders and messages are fictional.";
+  "Concept demo, not a real service. All patients, orders and messages are fictional.";
 
 /** The welcome page's contact section (components/welcome/BuilderContact.tsx), for Help > About me. */
 export const BUILDER_ABOUT_HREF = "/#welcome-team-title";

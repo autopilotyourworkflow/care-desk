@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     template: "%s · Care Desk",
   },
   description:
-    "Care Desk drafts routine patient-support replies in seconds and sends anything clinical straight to a person. A concept for Dispensed, built by Chanon Poovaviranon (Beam). Not affiliated with Dispensed. All patients, orders and messages are fictional.",
+    "Care Desk drafts routine patient-support replies in seconds and sends anything clinical straight to a person. A concept built by Chanon Poovaviranon (Beam). All patients, orders and messages are fictional.",
   applicationName: "Care Desk",
   authors: [{ name: "Chanon Poovaviranon (Beam)" }],
   icons: {

@@ -4,7 +4,7 @@ import { TryPage } from "@/components/try/TryPage";
 export const metadata: Metadata = {
   title: "Try a message",
   description:
-    "Write as one of three fictional patients and watch Care Desk's checks run live: personal details removed, safety rules first, then a checked draft or a safety stop. Unofficial concept for Dispensed by Chanon Poovaviranon (Beam).",
+    "Write as one of three fictional patients and watch Care Desk's checks run live: personal details removed, safety rules first, then a checked draft or a safety stop. A concept by Chanon Poovaviranon (Beam).",
 };
 
 export default function Page() {

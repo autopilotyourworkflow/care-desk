@@ -85,7 +85,7 @@ function Hero() {
             </Button>
           </div>
           <p className="mt-10 max-w-[52ch] text-xs text-on-navy-muted sm:mt-14">
-            Concept for Dispensed. Not affiliated with Dispensed. All patients, orders and messages are fictional.
+            Concept demo, not a real service. All patients, orders and messages are fictional.
           </p>
         </section>
 
